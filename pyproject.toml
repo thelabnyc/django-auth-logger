@@ -23,7 +23,7 @@ Repository = "https://gitlab.com/thelabnyc/django-auth-logger"
 
 [dependency-groups]
 dev = [
-    "ruff (>=0.17.6)",
+    "ruff (>=0.17.7)",
     "freezegun==1.5.5",
     "django-stubs[compatible-mypy] (==6.1.3)",
     "tox>=4.68.3",
